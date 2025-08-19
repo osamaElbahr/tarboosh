@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>طلب أوردر - مطعم الطربوش السوري</title>
   <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="C:\Users\Acer\Desktop\osama\صور\طربوش.webp" type="image/png" />
+  <link rel="icon" href="صور/طربوش.webp" type="image/png" />
   <style>
 
     /* تحسين تنسيق النموذج */
@@ -63,6 +63,87 @@
       font-size: 1.3rem;
       color: #111;
     }
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+.order-form-section {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url("صور/مطبخ.jpg") no-repeat center center;
+  background-size: cover;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.order-form-section h1,
+.order-form-section h2 {
+  font-size: 32px;
+  font-weight: 2000;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.order-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.order-form input[type="text"],
+.order-form input[type="tel"],
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.checkbox-group {
+  background-color: #fff;
+  padding: 10px;
+  border: 1px dashed #aaa;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.checkbox-group label {
+  display: block;
+  margin: 5px 0;
+  font-weight: normal;
+}
+
+#total {
+  color: #d6336c;
+  font-weight: bold;
+}
+
+.order-form button {
+  display: block;
+  width: 100%;
+  background-color: #28a745;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.order-form button:hover {
+  background-color: #218838;
+}
+
+
+
+
+
+    
   </style>
 </head>
 <body>
@@ -76,55 +157,150 @@
     </nav>
   </header>
 
-  <section class="order-form-section">
-    <h2>أكمل بيانات الطلب</h2>
+  <style>
+  .order-form-section {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Arial', sans-serif;
+    direction: rtl;
+  }
 
-    <form class="order-form">
-      <label for="name">الاسم الكامل:</label>
-      <input type="text" id="name" name="name" required />
+  .order-form-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
 
-      <label for="phone">رقم الموبايل:</label>
-      <input type="tel" id="phone" name="phone" required />
+  .order-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
 
-      <label for="address">العنوان:</label>
-      <textarea id="address" name="address" rows="3" required></textarea>
+  .order-form input[type="text"],
+  .order-form input[type="tel"],
+  .order-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+  }
 
-      <label>اختر طلباتك:</label>
-      <div class="checkbox-group">
+  .checkbox-group {
+    background-color: #fff;
+    padding: 10px;
+    border: 1px dashed #aaa;
+    border-radius: 5px;
+    margin-bottom: 15px;
+  }
 
-        <!-- الأطباق الرئيسية -->
-        <label><input type="checkbox" value="45" class="item" /> شاورما دجاج - 45 جنيه</label>
-        <label><input type="checkbox" value="70" class="item" /> كباب مشوي - 70 جنيه</label>
-        <label><input type="checkbox" value="40" class="item" /> لحم بعجين - 40 جنيه</label>
-        <label><input type="checkbox" value="75" class="item" /> منسف - 75 جنيه</label>
-        <label><input type="checkbox" value="65" class="item" /> مقلوبة - 65 جنيه</label>
-        <label><input type="checkbox" value="60" class="item" /> شيش طاووق - 60 جنيه</label>
+  .checkbox-group label {
+    display: block;
+    margin: 5px 0;
+    font-weight: normal;
+  }
 
-        <!-- المقبلات -->
-        <label><input type="checkbox" value="25" class="item" /> فتوش - 25 جنيه</label>
-        <label><input type="checkbox" value="20" class="item" /> حمص بالطحينة - 20 جنيه</label>
-        <label><input type="checkbox" value="28" class="item" /> بابا غنوج - 28 جنيه</label>
-        <label><input type="checkbox" value="27" class="item" /> متبل - 27 جنيه</label>
-        <label><input type="checkbox" value="30" class="item" /> ورق عنب - 30 جنيه</label>
-        <label><input type="checkbox" value="35" class="item" /> سبرنج رولز بالخضار - 35 جنيه</label>
+  #total {
+    color: #d6336c;
+    font-weight: bold;
+  }
 
-        <!-- المشروبات -->
-        <label><input type="checkbox" value="18" class="item" /> عصير رمان طبيعي - 18 جنيه</label>
-        <label><input type="checkbox" value="22" class="item" /> سحلب - 22 جنيه</label>
-        <label><input type="checkbox" value="15" class="item" /> تمر هندي - 15 جنيه</label>
+  .order-form button {
+    display: block;
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
 
-        <!-- الحلويات -->
-        <label><input type="checkbox" value="22" class="item" /> مهلبية بالفستق - 22 جنيه</label>
-        <label><input type="checkbox" value="35" class="item" /> كنافة نابلسية - 35 جنيه</label>
-        <label><input type="checkbox" value="28" class="item" /> معمول - 28 جنيه</label>
+  .order-form button:hover {
+    background-color: #218838;
+  }
 
-      </div>
+  
+  h1 {
+    font-size: 36px; /* كبر الخط */
+    font-family: 'Cairo', sans-serif; /* خط عربي أنيق */
+    font-weight: 700; /* سُمك الخط */
+    color: #ffffff; /* لون غامق شوي */
+    text-align: center; /* توسيط العنوان */
+    margin-bottom: 20px;
+  }
 
-      <p><strong>السعر الإجمالي: <span id="total">0</span> جنيه</span></strong></p>
 
-      <button type="submit">تأكيد الطلب</button>
-    </form>
-  </section>
+</style>
+
+<section class="order-form-section">
+  <h1>أكمل بيانات الطلب</h2>
+
+  <form class="order-form">
+    <label for="name">الاسم الكامل:</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="phone">رقم الموبايل:</label>
+    <input type="tel" id="phone" name="phone" required />
+
+    <label for="address">العنوان:</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+
+    <label>اختر طلباتك:</label>
+    <div class="checkbox-group">
+
+      <label><input type="checkbox" value="45" class="item" /> شاورما دجاج - 45 جنيه</label>
+      <label><input type="checkbox" value="70" class="item" /> كباب مشوي - 70 جنيه</label>
+      <label><input type="checkbox" value="40" class="item" /> لحم بعجين - 40 جنيه</label>
+      <label><input type="checkbox" value="75" class="item" /> منسف - 75 جنيه</label>
+      <label><input type="checkbox" value="65" class="item" /> مقلوبة - 65 جنيه</label>
+      <label><input type="checkbox" value="60" class="item" /> شيش طاووق - 60 جنيه</label>
+
+      <label><input type="checkbox" value="25" class="item" /> فتوش - 25 جنيه</label>
+      <label><input type="checkbox" value="20" class="item" /> حمص بالطحينة - 20 جنيه</label>
+      <label><input type="checkbox" value="28" class="item" /> بابا غنوج - 28 جنيه</label>
+      <label><input type="checkbox" value="27" class="item" /> متبل - 27 جنيه</label>
+      <label><input type="checkbox" value="30" class="item" /> ورق عنب - 30 جنيه</label>
+      <label><input type="checkbox" value="35" class="item" /> سبرنج رولز بالخضار - 35 جنيه</label>
+
+      <label><input type="checkbox" value="18" class="item" /> عصير رمان طبيعي - 18 جنيه</label>
+      <label><input type="checkbox" value="22" class="item" /> سحلب - 22 جنيه</label>
+      <label><input type="checkbox" value="15" class="item" /> تمر هندي - 15 جنيه</label>
+
+      <label><input type="checkbox" value="22" class="item" /> مهلبية بالفستق - 22 جنيه</label>
+      <label><input type="checkbox" value="35" class="item" /> كنافة نابلسية - 35 جنيه</label>
+      <label><input type="checkbox" value="28" class="item" /> معمول - 28 جنيه</label>
+
+    </div>
+
+    <p><strong>السعر الإجمالي: <span id="total">0</span> جنيه</strong></p>
+
+    <button type="submit">تأكيد الطلب</button>
+  </form>
+</section>
+
+<script>
+  const items = document.querySelectorAll(".item");
+  const totalDisplay = document.getElementById("total");
+
+  items.forEach(item => {
+    item.addEventListener("change", () => {
+      let total = 0;
+      items.forEach(i => {
+        if (i.checked) total += parseFloat(i.value);
+      });
+      totalDisplay.textContent = total;
+    });
+  });
+</script>
+
 
   <footer>
     <p>© 2025 مطعم الطربوش السوري - جميع الحقوق محفوظة</p>
